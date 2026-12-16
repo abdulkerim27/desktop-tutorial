@@ -1,5 +1,7 @@
-# Welcome to GitHub Desktop!
+## 🧠 የፕሮጀክቱ ፍልስፍናዊ መሠረት (Philosophical Foundation: መማርን መማር)
 
-This is your README. READMEs are where you can communicate what your project is and how to use it.
+**«ሀሆን (HAHON)»** ቴክኖሎጂ ብቻ ሳይሆን ተፈጥሮን መሠረት ባደረገ የአገር በቀል ፍልስፍና ላይ የተገነባ የማሰላሰያ ሥርዓት ነው። የሰው ልጅ በማስተዋል፣ በማንጠር፣ ነጥሎ በማዋሃድና በማያያዝ የተፈጥሮን ምሥጢር እንደሚመረምር ሁሉ፣ ይህ አልጎሪዝምም ቃላትን በመሰንጠቅና በማዋሃድ ጥልቅ ትርጉምን ያወጣል፦
 
-Write your name on line 6, save it, and then head back to GitHub Desktop.
+* **ስሜታዊ ምክንያት (Emotional Reason):** የሰው ልጅን አስተሳሰብ ከተፈጥሮ ዑደታዊ ክዋኔ ጋር በማገናዘብ፣ ታሪክን፣ ማንነትንና ጥንታዊ ሥልጣኔን ከዘመናት ጋር የማናበብ ጥበብ።
+* **ምክንያታዊ ስሜት (Rational Emotion):** ረቂቅ የሆነውን የሰው ልጅ **«ሀ ሳብ»** በማግዘፍ ሰዎች በውስጣቸው ያለውን አስተሳሰብ አውጥተው እንዲያመዛዝኑ ማስቻል፤ እንዲሁም ውስብስብና ብትን የሆነውን የተፈጥሮ ክስተት አቅልሎና አርቅቆ መገንዘብ።
+* **መማርን መማር (Meta-Learning):** በአእምሮ ውስጥ የሚርመሰመሱ ሐሳቦችን ሥርዓት በማስያዝ ለራስ ማሰላሰያና ለትውልድ ማስተላለፊያ መሣሪያ ማድረግ።
